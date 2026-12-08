@@ -20,13 +20,13 @@ profile nonce of the delegated credential's subject: the subject is the profile 
 
 # delegatedCredential
 
-the credential the agent may prove, identified by its context, type and claim hash.
+the credential the agent may prove, identified by its context, type and core claim hash.
 
 ```
   "delegatedCredential": {
     "credentialContext": "https://example.com/citizen.jsonld",
     "credentialType": "CitizenCredential",
-    "claimHash": "1234…"
+    "coreClaimHash": "1234…"
   }
 ```
 
@@ -38,7 +38,7 @@ JSON-LD context of the delegated credential.
 
 type of the delegated credential.
 
-# claimHash
+# coreClaimHash
 
 hash of the delegated credential's core claim, `Poseidon(Poseidon(claim[0..3]), Poseidon(claim[4..7]))`: the value `credentialAtomicQueryV3` hashes with its link nonce into `linkID`. Non-negative integer, as a decimal string.
 
