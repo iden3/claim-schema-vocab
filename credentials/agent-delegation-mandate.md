@@ -52,7 +52,11 @@ the fields of the delegated credential and the operators on each that the mandat
 
 # field
 
-a field of the delegated credential's subject.
+a field of the delegated credential's subject. `credentialSubject`, with the operator `$noop` only, stands for the credential itself: the mandate allows proving that the user holds it, as a query without `credentialSubject` asks.
+
+```
+  "scope": [{ "field": "credentialSubject", "operators": ["$noop"] }]
+```
 
 # operators
 
