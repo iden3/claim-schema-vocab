@@ -220,6 +220,123 @@
         }
       }
     },
+    "JJSignature2026": {
+      "@id": "https://schema.iden3.io/core/jsonld/iden3proofs.jsonld#JJSignature2026",
+      "@context": {
+        "@version": 1.1,
+        "@protected": true,
+        "id": "@id",
+        "@vocab": "https://schema.iden3.io/core/vocab/JJSignature2026.md#",
+        "@propagate": true,
+        "type": "@type",
+        "xsd": "http://www.w3.org/2001/XMLSchema#",
+        "coreClaim": {
+          "@id": "coreClaim",
+          "@type": "xsd:string"
+        },
+        "issuerData": {
+          "@id": "issuerData",
+          "@context": {
+            "@version": 1.1,
+            "authCoreClaim": {
+              "@id": "authCoreClaim",
+              "@type": "xsd:string"
+            },
+            "mtp": {
+              "@id": "https://schema.iden3.io/core/jsonld/iden3proofs.jsonld#SparseMerkleTreeProof",
+              "@type": "SparseMerkleTreeProof"
+            },
+            "revocationStatus": {
+              "@id": "revocationStatus",
+              "@type": "@id"
+            },
+            "state": {
+              "@id": "state",
+              "@context": {
+                "@version": 1.1,
+                "rootOfRoots": {
+                  "@id": "rootOfRoots",
+                  "@type": "xsd:string"
+                },
+                "claimsTreeRoot": {
+                  "@id": "claimsTreeRoot",
+                  "@type": "xsd:string"
+                },
+                "revocationTreeRoot": {
+                  "@id": "revocationTreeRoot",
+                  "@type": "xsd:string"
+                },
+                "value": {
+                  "@id": "value",
+                  "@type": "xsd:string"
+                }
+              }
+            }
+          }
+        },
+        "signature": {
+          "@id": "signature",
+          "@type": "https://w3id.org/security#multibase"
+        },
+        "domain": "https://w3id.org/security#domain",
+        "creator": {
+          "@id": "creator",
+          "@type": "http://www.w3.org/2001/XMLSchema#string"
+        },
+        "challenge": "https://w3id.org/security#challenge",
+        "created": {
+          "@id": "created",
+          "@type": "http://www.w3.org/2001/XMLSchema#dateTime"
+        },
+        "expires": {
+          "@id": "https://w3id.org/security#expiration",
+          "@type": "http://www.w3.org/2001/XMLSchema#dateTime"
+        },
+        "nonce": "https://w3id.org/security#nonce",
+        "proofPurpose": {
+          "@id": "https://w3id.org/security#proofPurpose",
+          "@type": "@vocab",
+          "@context": {
+            "@protected": true,
+            "id": "@id",
+            "type": "@type",
+            "assertionMethod": {
+              "@id": "https://w3id.org/security#assertionMethod",
+              "@type": "@id",
+              "@container": "@set"
+            },
+            "authentication": {
+              "@id": "https://w3id.org/security#authenticationMethod",
+              "@type": "@id",
+              "@container": "@set"
+            },
+            "capabilityInvocation": {
+              "@id": "https://w3id.org/security#capabilityInvocationMethod",
+              "@type": "@id",
+              "@container": "@set"
+            },
+            "capabilityDelegation": {
+              "@id": "https://w3id.org/security#capabilityDelegationMethod",
+              "@type": "@id",
+              "@container": "@set"
+            },
+            "keyAgreement": {
+              "@id": "https://w3id.org/security#keyAgreementMethod",
+              "@type": "@id",
+              "@container": "@set"
+            }
+          }
+        },
+        "proofValue": {
+          "@id": "https://w3id.org/security#proofValue",
+          "@type": "https://w3id.org/security#multibase"
+        },
+        "verificationMethod": {
+          "@id": "https://w3id.org/security#verificationMethod",
+          "@type": "@id"
+        }
+      }
+    },
     "Iden3ReverseSparseMerkleTreeProof": {
       "@id": "https://schema.iden3.io/core/jsonld/iden3proofs.jsonld#Iden3ReverseSparseMerkleTreeProof",
       "@context": {
